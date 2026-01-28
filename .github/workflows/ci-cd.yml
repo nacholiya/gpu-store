@@ -34,10 +34,10 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Lint
-        run: pnpm -r lint
+        run: pnpm -r --if-present lint
 
       - name: Build
-        run: pnpm -r build
+        run: pnpm -r --if-present build
 
   docker:
     name: Build and Push Images
